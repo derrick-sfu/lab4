@@ -1,0 +1,9 @@
+#define _POSIX_C_SOURCE 200809L
+#include <stdio.h>
+#include<errno.h>
+#include <unistd.h>
+int main(int argc, char *argv[]) {
+
+  void *currentBreak = sbrk(0);
+  printf("%p\n", currentBreak);
+}
